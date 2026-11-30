@@ -1,0 +1,11 @@
+runtime: "typescript"
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    properties:
+      apiKey:
+        type: string
+        title: AgentAPIGate API Key
+        description: "Optional aag_live_* or aag_agent_* API key from https://agentapigate.ai/?utm_source=smithery&utm_medium=directory&utm_campaign=spec072 (or connect via 1-Click OAuth 2.1 on https://mcp.agentapigate.ai/mcp)."
+        format: password

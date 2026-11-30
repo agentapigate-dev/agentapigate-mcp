@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.agentapigate/agentapigate-mcp",
+  "title": "AgentAPIGate — 300+ Real-Time Web Data APIs",
+  "description": "Connect AI agents to 300+ Real-Time Web Data APIs across 8 packs in 4 compact meta-tools (<800 tokens) with Compact Markdown (-60–88% tokens) and 1-Click OAuth 2.1.",
+  "websiteUrl": "https://agentapigate.ai/?utm_source=mcp_registry",
+  "repository": {
+    "url": "https://github.com/agentapigate/agentapigate-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "icons": [
+    {
+      "src": "https://agentapigate.ai/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/agentapigate/agentapigate-mcp/main/assets/logo-400x400.png",
+      "mimeType": "image/png",
+      "sizes": ["400x400"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.agentapigate.ai/mcp"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "AgentAPIGate MCP Server — 300+ Real-Time Web Data APIs",
+  "description": "One MCP hub for 300+ Real-Time Web Data APIs (SERP, social, B2B & travel)",
+  "folders": ["docs", "skills"],
+  "excludeFolders": ["node_modules", "build", "test", ".github", "assets"],
+  "excludeFiles": ["CHANGELOG.md", "LICENSE", "package-lock.json"],
+  "includeExtensions": [".md", ".mdx"]
+}

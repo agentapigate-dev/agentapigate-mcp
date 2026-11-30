@@ -1,0 +1,61 @@
+{
+  "name": "@agentapigate/mcp",
+  "version": "1.0.0",
+  "mcpName": "ai.agentapigate/agentapigate-mcp",
+  "description": "Official AgentAPIGate MCP Server — Progressive 4-meta-tool discovery across 300+ Real-Time Web Data APIs (Google SERP, Web-to-Markdown, X, YouTube Transcripts, Reddit, TikTok, B2B, ATS Jobs, Travel & E-Commerce) in <800 schema tokens.",
+  "license": "MIT",
+  "author": "AgentAPIGate <support@agentapigate.ai>",
+  "homepage": "https://agentapigate.ai/?utm_source=github_agentapigate_mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentapigate/agentapigate-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/agentapigate/agentapigate-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agentapigate",
+    "web-search",
+    "url-to-markdown",
+    "social-data",
+    "b2b-data",
+    "ai-agents",
+    "claude",
+    "cursor",
+    "cline"
+  ],
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "agentapigate-mcp": "build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "llms-install.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "dev": "tsc --watch",
+    "start": "node build/index.js",
+    "test": "npm run build && node --test test/server.test.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
