@@ -1,0 +1,67 @@
+{
+  "aid": "agentapigate",
+  "name": "AgentAPIGate",
+  "description": "Unified developer API gateway and Streamable HTTP MCP server across 539+ real-time web search, clean Markdown extraction, social, B2B firmographic, ATS job-board, and e-commerce endpoints with $0.50/1K non-expiring PAYG credits and Coinbase x402 USDC pay-per-call.",
+  "url": "https://raw.githubusercontent.com/agentapigate-dev/agentapigate-mcp/main/apis.json",
+  "image": "https://agentapigate.ai/favicon.ico",
+  "created": "2026-11-01",
+  "modified": "2026-12-06",
+  "specificationVersion": "0.19",
+  "tags": [
+    "Web Scraping API",
+    "MCP Server",
+    "AI Agent Data",
+    "SERP API",
+    "B2B Enrichment",
+    "x402"
+  ],
+  "apis": [
+    {
+      "aid": "agentapigate:gateway-v1",
+      "name": "AgentAPIGate Unified REST & x402 Gateway",
+      "description": "539+ real-time web, social, B2B, jobs, reviews, and e-commerce JSON/Markdown endpoints under one API key or Coinbase x402 USDC pay-per-call.",
+      "humanURL": "https://agentapigate.ai/docs",
+      "baseURL": "https://api.agentapigate.ai/v1",
+      "tags": [
+        "REST",
+        "JSON",
+        "Markdown",
+        "x402"
+      ],
+      "properties": [
+        {
+          "type": "Documentation",
+          "url": "https://agentapigate.ai/docs"
+        },
+        {
+          "type": "Pricing",
+          "url": "https://agentapigate.ai/pricing"
+        },
+        {
+          "type": "MCPServer",
+          "url": "https://mcp.agentapigate.ai/mcp"
+        },
+        {
+          "type": "AgentCard",
+          "url": "https://agentapigate.ai/.well-known/agent-card.json"
+        },
+        {
+          "type": "LLMsTxt",
+          "url": "https://agentapigate.ai/llms.txt"
+        }
+      ],
+      "contact": [
+        {
+          "FN": "AgentAPIGate Developer Support",
+          "email": "developer@agentapigate.ai"
+        }
+      ]
+    }
+  ],
+  "maintainers": [
+    {
+      "FN": "AgentAPIGate Engineering",
+      "email": "developer@agentapigate.ai"
+    }
+  ]
+}
